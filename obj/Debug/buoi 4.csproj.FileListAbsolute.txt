@@ -1,0 +1,10 @@
+F:\Mon1\buoi 4\bin\Debug\buoi 4.exe.config
+F:\Mon1\buoi 4\bin\Debug\buoi 4.exe
+F:\Mon1\buoi 4\bin\Debug\buoi 4.pdb
+F:\Mon1\buoi 4\obj\Debug\buoi 4.csproj.AssemblyReference.cache
+F:\Mon1\buoi 4\obj\Debug\buoi_4.Form1.resources
+F:\Mon1\buoi 4\obj\Debug\buoi_4.Properties.Resources.resources
+F:\Mon1\buoi 4\obj\Debug\buoi 4.csproj.GenerateResource.cache
+F:\Mon1\buoi 4\obj\Debug\buoi 4.csproj.CoreCompileInputs.cache
+F:\Mon1\buoi 4\obj\Debug\buoi 4.exe
+F:\Mon1\buoi 4\obj\Debug\buoi 4.pdb
